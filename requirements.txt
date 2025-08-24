@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+tensorflow
+numpy
+Pillow
+opencv-python
+gradio
+python-multipart
+nibabel
+scikit-image
+matplotlib
+requests
