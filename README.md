@@ -177,7 +177,7 @@ This project was developed during the NeuroViz Hackathon. For contributions:
 
 ## 👥 Team
 
-**Developed by:** [Your Name]  
+**Developed by:** [Laiba Idrees]  
 **Role:** Full Stack Developer & AI Engineer  
 **Hackathon:** NeuroViz 3-Day Hackathon  
 **Duration:** 3 Days  
@@ -187,17 +187,6 @@ This project was developed during the NeuroViz Hackathon. For contributions:
 - **NeuroViz Hackathon** organizers and mentors
 - **Medical imaging community** for datasets and research
 - **Flutter and FastAPI** communities for excellent frameworks
-- **Open source contributors** who made this possible
-
-## 📞 Contact
-
-- **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- **Email:** your.email@example.com
-- **LinkedIn:** [Your LinkedIn](https://linkedin.com/in/yourprofile)
-
-
-
----
 
 > **Built with ❤️ during NeuroViz Hackathon**  
 > *Empowering healthcare through AI innovation*
